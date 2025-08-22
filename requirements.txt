@@ -1,0 +1,30 @@
+# Core scientific stack
+numpy>=1.24,<3.0
+matplotlib>=3.7,<3.10
+opencv-python>=4.8,<5.0
+
+# Hugging Face diffusion pipeline
+# For CPU-only, these work; for CUDA, install torch matching your CUDA version (see README)
+diffusers>=0.29.0,<0.32.0
+transformers>=4.41.0,<4.46.0
+accelerate>=0.27.0,<1.0.0
+safetensors>=0.4.3,<0.5.0
+
+# PyTorch (leave unpinned due to CUDA-specific wheels)
+# See README for installation guidance
+# torch
+
+# Translation utility
+deep-translator>=1.11.4,<2.0.0
+
+# Video processing
+moviepy>=1.0.3,<2.0.0
+imageio>=2.31,<3.0
+imageio-ffmpeg>=0.4.8,<0.7.0
+pillow>=10.0,<12.0
+
+# HTTP requests
+requests>=2.31,<3.0
+
+# Env loader
+python-dotenv>=1.0.1,<2.0
